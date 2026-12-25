@@ -11,6 +11,16 @@ Built with pure Node.js 20+ ESM and `Intl.DateTimeFormat`. Zero npm dependencies
 
 ---
 
+![Terminal demo of cron-chaos-lab](docs/demo.svg)
+
+Run it without cloning or installing (Node.js 20 or newer):
+
+```bash
+npx github:AI-GrandFather/cron-chaos-lab dst-audit "30 2 * * *" --tz America/New_York --year 2027
+```
+
+[What changed in the latest version](CHANGELOG.md)
+
 ## Why This Exists
 
 Production cron outages almost never come from a syntax typo—they come from **timezones, Daylight Saving Time, calendar edge cases, and silent collisions**:

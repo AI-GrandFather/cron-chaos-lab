@@ -1,6 +1,6 @@
 {
   "name": "cron-chaos-lab",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zero-dependency cron expression debugger, human-English translator, IANA timezone/DST ghost-run auditor, repo schedule scanner, overlap/thundering-herd simulator & SVG Gantt timeline generator.",
   "type": "module",
   "main": "./src/index.mjs",
@@ -44,5 +44,13 @@
   "homepage": "https://github.com/AI-GrandFather/cron-chaos-lab#readme",
   "bugs": {
     "url": "https://github.com/AI-GrandFather/cron-chaos-lab/issues"
-  }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
 }

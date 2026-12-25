@@ -13,7 +13,7 @@ import { scanRepository } from "../src/repo-scanner.mjs";
 import { simulateSchedule, suggestStagger } from "../src/simulator.mjs";
 import { generateHtmlReport } from "../src/report-html.mjs";
 
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 
 function printHelp() {
   console.log(`cron-chaos-lab v${VERSION}
