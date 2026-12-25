@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Run test suite
+        run: npm test
+      - name: Smoke-test CLI
+        run: |
+          node bin/cron-lab.mjs explain "*/15 9-17 * * 1-5" --tz America/New_York --next 5
+          node bin/cron-lab.mjs dst-audit "30 2 * * *" --tz America/New_York --year 2026
+          node bin/cron-lab.mjs simulate examples/jobs.json --hours 24 --stagger

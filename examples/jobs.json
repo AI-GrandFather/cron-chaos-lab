@@ -1,0 +1,56 @@
+[
+  {
+    "name": "nightly-billing-sync",
+    "expression": "0 0 * * *",
+    "tz": "UTC",
+    "durationMin": 12
+  },
+  {
+    "name": "warehouse-etl-rollup",
+    "expression": "0 0 * * *",
+    "tz": "UTC",
+    "durationMin": 18
+  },
+  {
+    "name": "search-index-rebuild",
+    "expression": "0 0 * * *",
+    "tz": "UTC",
+    "durationMin": 15
+  },
+  {
+    "name": "invoice-pdf-batch",
+    "expression": "0 0 * * *",
+    "tz": "UTC",
+    "durationMin": 10
+  },
+  {
+    "name": "metrics-flush",
+    "expression": "*/5 * * * *",
+    "tz": "UTC",
+    "durationMin": 8
+  },
+  {
+    "name": "hourly-cache-warm",
+    "expression": "0 * * * *",
+    "tz": "UTC",
+    "durationMin": 4
+  },
+  {
+    "name": "hourly-webhook-retry",
+    "expression": "0 * * * *",
+    "tz": "UTC",
+    "durationMin": 3
+  },
+  {
+    "name": "hourly-audit-digest",
+    "expression": "0 * * * *",
+    "tz": "UTC",
+    "durationMin": 5
+  },
+  {
+    "name": "ny-payroll-cutoff",
+    "expression": "30 2 * * *",
+    "tz": "America/New_York",
+    "durationMin": 6
+  }
+]

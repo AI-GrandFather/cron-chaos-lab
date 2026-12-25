@@ -1,0 +1,45 @@
+{
+  "name": "cron-chaos-lab",
+  "version": "1.0.0",
+  "description": "Zero-dependency cron expression debugger, human-English translator, IANA timezone/DST ghost-run auditor, repo schedule scanner, overlap/thundering-herd simulator & SVG Gantt timeline generator.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./parser": "./src/parser.mjs",
+    "./english": "./src/english.mjs",
+    "./tz-engine": "./src/tz-engine.mjs",
+    "./repo-scanner": "./src/repo-scanner.mjs",
+    "./simulator": "./src/simulator.mjs",
+    "./report-html": "./src/report-html.mjs"
+  },
+  "bin": {
+    "cron-lab": "./bin/cron-lab.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "demo": "node bin/cron-lab.mjs simulate examples/jobs.json --hours 24 --stagger"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "cron",
+    "crontab",
+    "dst",
+    "timezone",
+    "scheduler",
+    "devops",
+    "kubernetes",
+    "github-actions",
+    "sre",
+    "nodejs"
+  ],
+  "author": "Mian Muhammad Athar <https://atharbuilds.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AI-GrandFather/cron-chaos-lab.git"
+  },
+  "homepage": "https://github.com/AI-GrandFather/cron-chaos-lab#readme"
+}
