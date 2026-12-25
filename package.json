@@ -35,11 +35,14 @@
     "sre",
     "nodejs"
   ],
-  "author": "Mian Muhammad Athar <https://atharbuilds.com>",
+  "author": "Mian Muhammad Athar <athar@atharbuilds.com> (https://atharbuilds.com)",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/AI-GrandFather/cron-chaos-lab.git"
   },
-  "homepage": "https://github.com/AI-GrandFather/cron-chaos-lab#readme"
+  "homepage": "https://github.com/AI-GrandFather/cron-chaos-lab#readme",
+  "bugs": {
+    "url": "https://github.com/AI-GrandFather/cron-chaos-lab/issues"
+  }
 }
