@@ -3,6 +3,7 @@
 [![CI](https://github.com/AI-GrandFather/cron-chaos-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/cron-chaos-lab/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
 [![Dependencies](https://img.shields.io/badge/dependencies-0-blue)](./package.json)
+[![npm](https://img.shields.io/npm/v/cron-chaos-lab)](https://www.npmjs.com/package/cron-chaos-lab)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](./LICENSE)
 
 **Zero-dependency cron expression debugger, human-English translator, IANA timezone/DST ghost-run auditor, repository schedule scanner, overlap/thundering-herd simulator, and SVG Gantt timeline generator.**
@@ -16,7 +17,7 @@ Built with pure Node.js 20+ ESM and `Intl.DateTimeFormat`. Zero npm dependencies
 Run it without cloning or installing (Node.js 20 or newer):
 
 ```bash
-npx github:AI-GrandFather/cron-chaos-lab dst-audit "30 2 * * *" --tz America/New_York --year 2027
+npx cron-chaos-lab dst-audit "30 2 * * *" --tz America/New_York --year 2027
 ```
 
 [What changed in the latest version](CHANGELOG.md)
